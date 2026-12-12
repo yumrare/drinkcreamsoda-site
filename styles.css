@@ -342,3 +342,6 @@ footer.yr-foot .yr-payrow{margin:14px 0 0}
 .yr-badge.extreme,.yr-corner.extreme{background:#7A1F2B}
 .yr-badge.medium,.yr-corner.medium{background:var(--violet)}
 .yr-badge.mild,.yr-corner.mild{background:#4A6FA5}
+.yr-logo .r{color:crimson}
+.yr-logo .dot{color:#D9A441}
+.yr-announce b{color:#F2A007}
